@@ -1,0 +1,2 @@
+-keep class com.dupecleaner.** { *; }
+-dontwarn com.dupecleaner.**

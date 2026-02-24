@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DupeCleaner</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="scanning">Scanning…</string>
+    <string name="duplicates_found">Duplicates Found</string>
+    <string name="no_duplicates">No duplicates found!</string>
+    <string name="select_all">Select All</string>
+    <string name="deselect_all">Deselect All</string>
+    <string name="delete_selected">Delete Selected</string>
+    <string name="move_selected">Move to Duplicates Folder</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="move">Move</string>
+    <string name="settings">Settings</string>
+    <string name="home">Home</string>
+    <string name="moved_files">Moved Files</string>
+    <string name="storage_freed">Storage Freed</string>
+    <string name="channel_name">DupeCleaner Scan</string>
+    <string name="channel_desc">Notifications for duplicate scan progress</string>
+</resources>
